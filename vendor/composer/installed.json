@@ -2,17 +2,17 @@
     "packages": [
         {
             "name": "automattic/jetpack-autoloader",
-            "version": "v5.0.11",
-            "version_normalized": "5.0.11.0",
+            "version": "v5.0.15",
+            "version_normalized": "5.0.15.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Automattic/jetpack-autoloader.git",
-                "reference": "90bf7b3bc29cb7be74105ac99afab4c21bc47e29"
+                "reference": "d5263d6ffa91dc0d0d39b1df54de1e9bb2091364"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Automattic/jetpack-autoloader/zipball/90bf7b3bc29cb7be74105ac99afab4c21bc47e29",
-                "reference": "90bf7b3bc29cb7be74105ac99afab4c21bc47e29",
+                "url": "https://api.github.com/repos/Automattic/jetpack-autoloader/zipball/d5263d6ffa91dc0d0d39b1df54de1e9bb2091364",
+                "reference": "d5263d6ffa91dc0d0d39b1df54de1e9bb2091364",
                 "shasum": ""
             },
             "require": {
@@ -20,12 +20,12 @@
                 "php": ">=7.2"
             },
             "require-dev": {
-                "automattic/jetpack-changelogger": "^6.0.7",
+                "automattic/jetpack-changelogger": "^6.0.12",
                 "automattic/phpunit-select-config": "^1.0.3",
                 "composer/composer": "^2.2",
                 "yoast/phpunit-polyfills": "^4.0.0"
             },
-            "time": "2025-10-06T10:32:52+00:00",
+            "time": "2025-12-15T11:22:11+00:00",
             "type": "composer-plugin",
             "extra": {
                 "class": "Automattic\\Jetpack\\Autoloader\\CustomAutoloaderPlugin",
@@ -64,7 +64,7 @@
                 "wordpress"
             ],
             "support": {
-                "source": "https://github.com/Automattic/jetpack-autoloader/tree/v5.0.11"
+                "source": "https://github.com/Automattic/jetpack-autoloader/tree/v5.0.15"
             },
             "install-path": "../automattic/jetpack-autoloader"
         },
@@ -574,82 +574,6 @@
             "install-path": "../psr/http-message"
         },
         {
-            "name": "wordpress/abilities-api",
-            "version": "v0.4.0",
-            "version_normalized": "0.4.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/WordPress/abilities-api.git",
-                "reference": "0759075aed37c4247adbf273bdebec096d52e825"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/WordPress/abilities-api/zipball/0759075aed37c4247adbf273bdebec096d52e825",
-                "reference": "0759075aed37c4247adbf273bdebec096d52e825",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^7.4 | ^8"
-            },
-            "require-dev": {
-                "automattic/vipwpcs": "^3.0",
-                "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-                "phpcompatibility/php-compatibility": "10.x-dev as 9.99.99",
-                "phpcompatibility/phpcompatibility-wp": "^2.1",
-                "phpstan/extension-installer": "^1.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpstan/phpstan-deprecation-rules": "^2.0.3",
-                "phpstan/phpstan-phpunit": "^2.0.3",
-                "phpunit/phpunit": "^8.5|^9.6",
-                "slevomat/coding-standard": "^8.0",
-                "squizlabs/php_codesniffer": "^3.9",
-                "szepeviktor/phpstan-wordpress": "^2.0.2",
-                "wp-coding-standards/wpcs": "^3.1",
-                "wp-phpunit/wp-phpunit": "^6.5",
-                "wpackagist-plugin/plugin-check": "^1.6",
-                "yoast/phpunit-polyfills": "^4.0"
-            },
-            "time": "2025-10-29T05:35:31+00:00",
-            "type": "library",
-            "extra": {
-                "installer-paths": {
-                    "vendor/{$vendor}/{$name}/": [
-                        "wpackagist-plugin/plugin-check"
-                    ]
-                }
-            },
-            "installation-source": "dist",
-            "autoload": {
-                "files": [
-                    "includes/bootstrap.php"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "WordPress AI Team",
-                    "homepage": "https://make.wordpress.org/ai/"
-                }
-            ],
-            "description": "AI Abilities for WordPress.",
-            "homepage": "https://github.com/WordPress/abilities-api",
-            "keywords": [
-                "abilities",
-                "ai",
-                "api",
-                "llm",
-                "wordpress"
-            ],
-            "support": {
-                "issues": "https://github.com/WordPress/abilities-api/issues",
-                "source": "https://github.com/WordPress/abilities-api"
-            },
-            "install-path": "../wordpress/abilities-api"
-        },
-        {
             "name": "wordpress/mcp-adapter",
             "version": "v0.3.0",
             "version_normalized": "0.3.0.0",
@@ -728,17 +652,17 @@
         },
         {
             "name": "wordpress/php-ai-client",
-            "version": "0.3.0",
-            "version_normalized": "0.3.0.0",
+            "version": "0.3.1",
+            "version_normalized": "0.3.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WordPress/php-ai-client.git",
-                "reference": "70e5e222c74d734f5740802057762135a8a33318"
+                "reference": "48cc7de403e00d3035ce2fcb88128dea5e283444"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WordPress/php-ai-client/zipball/70e5e222c74d734f5740802057762135a8a33318",
-                "reference": "70e5e222c74d734f5740802057762135a8a33318",
+                "url": "https://api.github.com/repos/WordPress/php-ai-client/zipball/48cc7de403e00d3035ce2fcb88128dea5e283444",
+                "reference": "48cc7de403e00d3035ce2fcb88128dea5e283444",
                 "shasum": ""
             },
             "require": {
@@ -762,7 +686,7 @@
                 "slevomat/coding-standard": "^8.20",
                 "squizlabs/php_codesniffer": "^3.7"
             },
-            "time": "2025-11-27T00:07:29+00:00",
+            "time": "2025-12-08T03:41:36+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -798,17 +722,17 @@
         },
         {
             "name": "wordpress/wp-ai-client",
-            "version": "0.2.0",
-            "version_normalized": "0.2.0.0",
+            "version": "0.2.1",
+            "version_normalized": "0.2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WordPress/wp-ai-client.git",
-                "reference": "152992c198553820d2ba656623c4e0816d3c77db"
+                "reference": "3abf133dc8c964672d1012dca070c1cdb6f0ad58"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WordPress/wp-ai-client/zipball/152992c198553820d2ba656623c4e0816d3c77db",
-                "reference": "152992c198553820d2ba656623c4e0816d3c77db",
+                "url": "https://api.github.com/repos/WordPress/wp-ai-client/zipball/3abf133dc8c964672d1012dca070c1cdb6f0ad58",
+                "reference": "3abf133dc8c964672d1012dca070c1cdb6f0ad58",
                 "shasum": ""
             },
             "require": {
@@ -829,7 +753,7 @@
                 "wp-phpunit/wp-phpunit": "^6.8",
                 "yoast/phpunit-polyfills": "^4.0"
             },
-            "time": "2025-12-02T00:19:41+00:00",
+            "time": "2025-12-04T20:12:45+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -837,26 +761,7 @@
                     "WordPress\\AI_Client\\": "includes/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "WordPress\\AI_Client\\PHPUnit\\Includes\\": "tests/phpunit/includes"
-                }
-            },
-            "scripts": {
-                "lint": [
-                    "@phpcs",
-                    "@phpstan"
-                ],
-                "phpcs": [
-                    "phpcs"
-                ],
-                "phpcbf": [
-                    "phpcbf"
-                ],
-                "phpstan": [
-                    "phpstan analyze --memory-limit=512M"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "GPL-2.0-or-later"
             ],

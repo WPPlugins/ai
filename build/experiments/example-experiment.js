@@ -1,1 +1,1 @@
-(()=>{"use strict";window.React,window.wp.i18n,window.ReactJSXRuntime})();
+(()=>{"use strict";window.wp.i18n,window.ReactJSXRuntime})();

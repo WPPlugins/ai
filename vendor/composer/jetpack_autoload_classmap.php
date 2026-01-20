@@ -7,43 +7,43 @@ $baseDir   = dirname($vendorDir);
 
 return array(
 	'Autoloader' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-autoloader.php'
 	),
 	'Autoloader_Handler' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-autoloader-handler.php'
 	),
 	'Autoloader_Locator' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-autoloader-locator.php'
 	),
 	'Automattic\\Jetpack\\Autoloader\\AutoloadFileWriter' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/AutoloadFileWriter.php'
 	),
 	'Automattic\\Jetpack\\Autoloader\\AutoloadGenerator' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/AutoloadGenerator.php'
 	),
 	'Automattic\\Jetpack\\Autoloader\\AutoloadProcessor' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/AutoloadProcessor.php'
 	),
 	'Automattic\\Jetpack\\Autoloader\\CustomAutoloaderPlugin' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/CustomAutoloaderPlugin.php'
 	),
 	'Automattic\\Jetpack\\Autoloader\\ManifestGenerator' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/ManifestGenerator.php'
 	),
 	'Container' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-container.php'
 	),
 	'Hook_Manager' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-hook-manager.php'
 	),
 	'Http\\Client\\Exception' => array(
@@ -215,11 +215,11 @@ return array(
 		'path'    => $vendorDir . '/php-http/promise/src/RejectedPromise.php'
 	),
 	'Latest_Autoloader_Guard' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-latest-autoloader-guard.php'
 	),
 	'Manifest_Reader' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-manifest-reader.php'
 	),
 	'Nyholm\\Psr7\\Factory\\HttplugFactory' => array(
@@ -267,19 +267,19 @@ return array(
 		'path'    => $vendorDir . '/nyholm/psr7/src/Uri.php'
 	),
 	'PHP_Autoloader' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-php-autoloader.php'
 	),
 	'Path_Processor' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-path-processor.php'
 	),
 	'Plugin_Locator' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-plugin-locator.php'
 	),
 	'Plugins_Handler' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-plugins-handler.php'
 	),
 	'Psr\\Http\\Client\\ClientExceptionInterface' => array(
@@ -351,15 +351,15 @@ return array(
 		'path'    => $vendorDir . '/psr/http-message/src/UriInterface.php'
 	),
 	'Shutdown_Handler' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-shutdown-handler.php'
 	),
 	'Version_Loader' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-version-loader.php'
 	),
 	'Version_Selector' => array(
-		'version' => '5.0.11',
+		'version' => '5.0.15',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-version-selector.php'
 	),
 	'WP\\MCP\\Abilities\\DiscoverAbilitiesAbility' => array(
@@ -562,572 +562,668 @@ return array(
 		'version' => '0.3.0.0',
 		'path'    => $vendorDir . '/wordpress/mcp-adapter/includes/Transport/Infrastructure/SessionManager.php'
 	),
+	'WordPress\\AI\\Abilities\\Excerpt_Generation\\Excerpt_Generation' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Abilities/Excerpt_Generation/Excerpt_Generation.php'
+	),
+	'WordPress\\AI\\Abilities\\Image\\Generate_Image' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Abilities/Image/Generate_Image.php'
+	),
+	'WordPress\\AI\\Abilities\\Image\\Import_Base64_Image' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Abilities/Image/Import_Base64_Image.php'
+	),
+	'WordPress\\AI\\Abilities\\Summarization\\Summarization' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Abilities/Summarization/Summarization.php'
+	),
 	'WordPress\\AI\\Abilities\\Title_Generation\\Title_Generation' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Abilities/Title_Generation/Title_Generation.php'
 	),
 	'WordPress\\AI\\Abilities\\Utilities\\Posts' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Abilities/Utilities/Posts.php'
 	),
 	'WordPress\\AI\\Abstracts\\Abstract_Ability' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Abstracts/Abstract_Ability.php'
 	),
 	'WordPress\\AI\\Abstracts\\Abstract_Experiment' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Abstracts/Abstract_Experiment.php'
 	),
 	'WordPress\\AI\\Asset_Loader' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Asset_Loader.php'
 	),
 	'WordPress\\AI\\Contracts\\Experiment' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Contracts/Experiment.php'
 	),
 	'WordPress\\AI\\Exception\\Invalid_Experiment_Exception' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Exception/Invalid_Experiment_Exception.php'
 	),
 	'WordPress\\AI\\Exception\\Invalid_Experiment_Metadata_Exception' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Exception/Invalid_Experiment_Metadata_Exception.php'
 	),
 	'WordPress\\AI\\Experiment_Loader' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Experiment_Loader.php'
 	),
 	'WordPress\\AI\\Experiment_Registry' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Experiment_Registry.php'
 	),
+	'WordPress\\AI\\Experiments\\Abilities_Explorer\\Abilities_Explorer' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Experiments/Abilities_Explorer/Abilities_Explorer.php'
+	),
+	'WordPress\\AI\\Experiments\\Abilities_Explorer\\Ability_Handler' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Experiments/Abilities_Explorer/Ability_Handler.php'
+	),
+	'WordPress\\AI\\Experiments\\Abilities_Explorer\\Ability_Table' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Experiments/Abilities_Explorer/Ability_Table.php'
+	),
+	'WordPress\\AI\\Experiments\\Abilities_Explorer\\Admin_Page' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Experiments/Abilities_Explorer/Admin_Page.php'
+	),
 	'WordPress\\AI\\Experiments\\Example_Experiment\\Example_Experiment' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Experiments/Example_Experiment/Example_Experiment.php'
 	),
+	'WordPress\\AI\\Experiments\\Excerpt_Generation\\Excerpt_Generation' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Experiments/Excerpt_Generation/Excerpt_Generation.php'
+	),
+	'WordPress\\AI\\Experiments\\Image_Generation\\Image_Generation' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Experiments/Image_Generation/Image_Generation.php'
+	),
+	'WordPress\\AI\\Experiments\\Summarization\\Summarization' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/includes/Experiments/Summarization/Summarization.php'
+	),
 	'WordPress\\AI\\Experiments\\Title_Generation\\Title_Generation' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Experiments/Title_Generation/Title_Generation.php'
 	),
 	'WordPress\\AI\\Settings\\Settings_Page' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Settings/Settings_Page.php'
 	),
 	'WordPress\\AI\\Settings\\Settings_Registration' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/includes/Settings/Settings_Registration.php'
 	),
+	'WordPress\\AI\\Tests\\Integration\\Experiments\\Abilities_Explorer\\Abilities_ExplorerTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Experiments/Abilities_Explorer/Abilities_ExplorerTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Experiments\\Abilities_Explorer\\Ability_HandlerTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Experiments/Abilities_Explorer/Ability_HandlerTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Experiments\\Abilities_Explorer\\Admin_PageTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Experiments/Abilities_Explorer/Admin_PageTest.php'
+	),
 	'WordPress\\AI\\Tests\\Integration\\Experiments\\Example_Experiment\\Example_ExperimentTest' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Experiments/Example_Experiment/Example_ExperimentTest.php'
 	),
+	'WordPress\\AI\\Tests\\Integration\\Experiments\\Image_Generation\\Image_GenerationTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Experiments/Image_Generation/Image_GenerationTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Experiments\\Summarization\\SummarizationTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Experiments/Summarization/SummarizationTest.php'
+	),
 	'WordPress\\AI\\Tests\\Integration\\Experiments\\Title_Generation\\Title_GenerationTest' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Experiments/Title_Generation/Title_GenerationTest.php'
 	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Excerpt_GenerationTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Excerpt_GenerationTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Image_GenerationTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Image_GenerationTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Image_ImportTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Image_ImportTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\SummarizationTest' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/SummarizationTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Test_Excerpt_Generation_Experiment' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Excerpt_GenerationTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Test_Image_Generation_Experiment' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Image_GenerationTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Test_Image_Import_Experiment' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Image_ImportTest.php'
+	),
+	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Test_Summarization_Experiment' => array(
+		'version' => '0.2.0.0',
+		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/SummarizationTest.php'
+	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Test_Title_Generation_Experiment' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Title_GenerationTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Abilities\\Title_GenerationTest' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Abilities/Title_GenerationTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Abstracts\\Abstract_AbilityTest' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Abstracts/Abstract_AbilityTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Abstracts\\Test_Ability' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Abstracts/Abstract_AbilityTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Abstracts\\Test_Ability_Experiment' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Abstracts/Abstract_AbilityTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Experiment_LoaderTest' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Experiment_LoaderTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Experiment_Registry_Test' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Experiment_RegistryTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\HelpersTest' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/HelpersTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Mock_Experiment' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Experiment_LoaderTest.php'
 	),
 	'WordPress\\AI\\Tests\\Integration\\Includes\\Test_Experiment' => array(
-		'version' => '0.1.1.0',
+		'version' => '0.2.0.0',
 		'path'    => $baseDir . '/tests/Integration/Includes/Experiment_RegistryTest.php'
 	),
 	'WordPress\\AI_Client\\AI_Client' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/AI_Client.php'
 	),
 	'WordPress\\AI_Client\\API_Credentials\\API_Credentials_Manager' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/API_Credentials/API_Credentials_Manager.php'
 	),
 	'WordPress\\AI_Client\\API_Credentials\\API_Credentials_Settings_Screen' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/API_Credentials/API_Credentials_Settings_Screen.php'
 	),
 	'WordPress\\AI_Client\\Builders\\Helpers\\Ability_Function_Resolver' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/Builders/Helpers/Ability_Function_Resolver.php'
 	),
 	'WordPress\\AI_Client\\Builders\\Prompt_Builder' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/Builders/Prompt_Builder.php'
 	),
 	'WordPress\\AI_Client\\Builders\\Prompt_Builder_With_WP_Error' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/Builders/Prompt_Builder_With_WP_Error.php'
 	),
 	'WordPress\\AI_Client\\Capabilities\\Capabilities_Manager' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/Capabilities/Capabilities_Manager.php'
 	),
 	'WordPress\\AI_Client\\HTTP\\WP_AI_Client_Discovery_Strategy' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/HTTP/WP_AI_Client_Discovery_Strategy.php'
 	),
 	'WordPress\\AI_Client\\HTTP\\WordPress_HTTP_Client' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/HTTP/WordPress_HTTP_Client.php'
 	),
 	'WordPress\\AI_Client\\REST_API\\AI_Prompt_REST_Controller' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/REST_API/AI_Prompt_REST_Controller.php'
 	),
 	'WordPress\\AI_Client\\REST_API\\JSON_Schema_To_WP_Schema_Converter' => array(
-		'version' => '0.2.0.0',
+		'version' => '0.2.1.0',
 		'path'    => $vendorDir . '/wordpress/wp-ai-client/includes/REST_API/JSON_Schema_To_WP_Schema_Converter.php'
 	),
 	'WordPress\\AiClient\\AiClient' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/AiClient.php'
 	),
 	'WordPress\\AiClient\\Builders\\MessageBuilder' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Builders/MessageBuilder.php'
 	),
 	'WordPress\\AiClient\\Builders\\PromptBuilder' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Builders/PromptBuilder.php'
 	),
 	'WordPress\\AiClient\\Common\\AbstractDataTransferObject' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Common/AbstractDataTransferObject.php'
 	),
 	'WordPress\\AiClient\\Common\\AbstractEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Common/AbstractEnum.php'
 	),
 	'WordPress\\AiClient\\Common\\Contracts\\AiClientExceptionInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Common/Contracts/AiClientExceptionInterface.php'
 	),
 	'WordPress\\AiClient\\Common\\Contracts\\WithArrayTransformationInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Common/Contracts/WithArrayTransformationInterface.php'
 	),
 	'WordPress\\AiClient\\Common\\Contracts\\WithJsonSchemaInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Common/Contracts/WithJsonSchemaInterface.php'
 	),
 	'WordPress\\AiClient\\Common\\Exception\\InvalidArgumentException' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Common/Exception/InvalidArgumentException.php'
 	),
 	'WordPress\\AiClient\\Common\\Exception\\RuntimeException' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Common/Exception/RuntimeException.php'
 	),
 	'WordPress\\AiClient\\Files\\DTO\\File' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Files/DTO/File.php'
 	),
 	'WordPress\\AiClient\\Files\\Enums\\FileTypeEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Files/Enums/FileTypeEnum.php'
 	),
 	'WordPress\\AiClient\\Files\\Enums\\MediaOrientationEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Files/Enums/MediaOrientationEnum.php'
 	),
 	'WordPress\\AiClient\\Files\\ValueObjects\\MimeType' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Files/ValueObjects/MimeType.php'
 	),
 	'WordPress\\AiClient\\Messages\\DTO\\Message' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/DTO/Message.php'
 	),
 	'WordPress\\AiClient\\Messages\\DTO\\MessagePart' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/DTO/MessagePart.php'
 	),
 	'WordPress\\AiClient\\Messages\\DTO\\ModelMessage' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/DTO/ModelMessage.php'
 	),
 	'WordPress\\AiClient\\Messages\\DTO\\UserMessage' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/DTO/UserMessage.php'
 	),
 	'WordPress\\AiClient\\Messages\\Enums\\MessagePartChannelEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/Enums/MessagePartChannelEnum.php'
 	),
 	'WordPress\\AiClient\\Messages\\Enums\\MessagePartTypeEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/Enums/MessagePartTypeEnum.php'
 	),
 	'WordPress\\AiClient\\Messages\\Enums\\MessageRoleEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/Enums/MessageRoleEnum.php'
 	),
 	'WordPress\\AiClient\\Messages\\Enums\\ModalityEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Messages/Enums/ModalityEnum.php'
 	),
 	'WordPress\\AiClient\\Operations\\Contracts\\OperationInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Operations/Contracts/OperationInterface.php'
 	),
 	'WordPress\\AiClient\\Operations\\DTO\\GenerativeAiOperation' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Operations/DTO/GenerativeAiOperation.php'
 	),
 	'WordPress\\AiClient\\Operations\\Enums\\OperationStateEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Operations/Enums/OperationStateEnum.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Anthropic\\AnthropicApiKeyRequestAuthentication' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Anthropic/AnthropicApiKeyRequestAuthentication.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Anthropic\\AnthropicModelMetadataDirectory' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Anthropic/AnthropicModelMetadataDirectory.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Anthropic\\AnthropicProvider' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Anthropic/AnthropicProvider.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Anthropic\\AnthropicTextGenerationModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Anthropic/AnthropicTextGenerationModel.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Google\\GoogleApiKeyRequestAuthentication' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Google/GoogleApiKeyRequestAuthentication.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Google\\GoogleImageGenerationModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Google/GoogleImageGenerationModel.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Google\\GoogleModelMetadataDirectory' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Google/GoogleModelMetadataDirectory.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Google\\GoogleProvider' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Google/GoogleProvider.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\Google\\GoogleTextGenerationModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/Google/GoogleTextGenerationModel.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\OpenAi\\OpenAiImageGenerationModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/OpenAi/OpenAiImageGenerationModel.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\OpenAi\\OpenAiModelMetadataDirectory' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/OpenAi/OpenAiModelMetadataDirectory.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\OpenAi\\OpenAiProvider' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/OpenAi/OpenAiProvider.php'
 	),
 	'WordPress\\AiClient\\ProviderImplementations\\OpenAi\\OpenAiTextGenerationModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/ProviderImplementations/OpenAi/OpenAiTextGenerationModel.php'
 	),
 	'WordPress\\AiClient\\Providers\\AbstractProvider' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/AbstractProvider.php'
 	),
 	'WordPress\\AiClient\\Providers\\ApiBasedImplementation\\AbstractApiBasedModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/ApiBasedImplementation/AbstractApiBasedModel.php'
 	),
 	'WordPress\\AiClient\\Providers\\ApiBasedImplementation\\AbstractApiBasedModelMetadataDirectory' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/ApiBasedImplementation/AbstractApiBasedModelMetadataDirectory.php'
 	),
 	'WordPress\\AiClient\\Providers\\ApiBasedImplementation\\AbstractApiProvider' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/ApiBasedImplementation/AbstractApiProvider.php'
 	),
 	'WordPress\\AiClient\\Providers\\ApiBasedImplementation\\Contracts\\ApiBasedModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/ApiBasedImplementation/Contracts/ApiBasedModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\ApiBasedImplementation\\GenerateTextApiBasedProviderAvailability' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/ApiBasedImplementation/GenerateTextApiBasedProviderAvailability.php'
 	),
 	'WordPress\\AiClient\\Providers\\ApiBasedImplementation\\ListModelsApiBasedProviderAvailability' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/ApiBasedImplementation/ListModelsApiBasedProviderAvailability.php'
 	),
 	'WordPress\\AiClient\\Providers\\Contracts\\ModelMetadataDirectoryInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Contracts/ModelMetadataDirectoryInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Contracts\\ProviderAvailabilityInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Contracts/ProviderAvailabilityInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Contracts\\ProviderInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Contracts/ProviderInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Contracts\\ProviderOperationsHandlerInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Contracts/ProviderOperationsHandlerInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Contracts\\ProviderWithOperationsHandlerInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Contracts/ProviderWithOperationsHandlerInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\DTO\\ProviderMetadata' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/DTO/ProviderMetadata.php'
 	),
 	'WordPress\\AiClient\\Providers\\DTO\\ProviderModelsMetadata' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/DTO/ProviderModelsMetadata.php'
 	),
 	'WordPress\\AiClient\\Providers\\Enums\\ProviderTypeEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Enums/ProviderTypeEnum.php'
 	),
 	'WordPress\\AiClient\\Providers\\Enums\\ToolTypeEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Enums/ToolTypeEnum.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Collections\\HeadersCollection' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Collections/HeadersCollection.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Contracts\\ClientWithOptionsInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Contracts/ClientWithOptionsInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Contracts\\HttpTransporterInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Contracts/HttpTransporterInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Contracts\\RequestAuthenticationInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Contracts/RequestAuthenticationInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Contracts\\WithHttpTransporterInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Contracts/WithHttpTransporterInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Contracts\\WithRequestAuthenticationInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Contracts/WithRequestAuthenticationInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\DTO\\ApiKeyRequestAuthentication' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/DTO/ApiKeyRequestAuthentication.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\DTO\\Request' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/DTO/Request.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\DTO\\RequestOptions' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/DTO/RequestOptions.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\DTO\\Response' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/DTO/Response.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Enums\\HttpMethodEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Enums/HttpMethodEnum.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Exception\\ClientException' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Exception/ClientException.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Exception\\NetworkException' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Exception/NetworkException.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Exception\\RedirectException' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Exception/RedirectException.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Exception\\ResponseException' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Exception/ResponseException.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Exception\\ServerException' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Exception/ServerException.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\HttpTransporter' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/HttpTransporter.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\HttpTransporterFactory' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/HttpTransporterFactory.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Traits\\WithHttpTransporterTrait' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Traits/WithHttpTransporterTrait.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Traits\\WithRequestAuthenticationTrait' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Traits/WithRequestAuthenticationTrait.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Util\\ResponseUtil' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Util/ResponseUtil.php'
 	),
 	'WordPress\\AiClient\\Providers\\Http\\Utilities\\ErrorMessageExtractor' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Http/Utilities/ErrorMessageExtractor.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\Contracts\\ModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/Contracts/ModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\DTO\\ModelConfig' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/DTO/ModelConfig.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\DTO\\ModelMetadata' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/DTO/ModelMetadata.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\DTO\\ModelRequirements' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/DTO/ModelRequirements.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\DTO\\RequiredOption' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/DTO/RequiredOption.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\DTO\\SupportedOption' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/DTO/SupportedOption.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\Enums\\CapabilityEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/Enums/CapabilityEnum.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\Enums\\OptionEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/Enums/OptionEnum.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\ImageGeneration\\Contracts\\ImageGenerationModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/ImageGeneration/Contracts/ImageGenerationModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\ImageGeneration\\Contracts\\ImageGenerationOperationModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/ImageGeneration/Contracts/ImageGenerationOperationModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\SpeechGeneration\\Contracts\\SpeechGenerationModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/SpeechGeneration/Contracts/SpeechGenerationModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\SpeechGeneration\\Contracts\\SpeechGenerationOperationModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/SpeechGeneration/Contracts/SpeechGenerationOperationModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\TextGeneration\\Contracts\\TextGenerationModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/TextGeneration/Contracts/TextGenerationModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\TextGeneration\\Contracts\\TextGenerationOperationModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/TextGeneration/Contracts/TextGenerationOperationModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\TextToSpeechConversion\\Contracts\\TextToSpeechConversionModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/TextToSpeechConversion/Contracts/TextToSpeechConversionModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\Models\\TextToSpeechConversion\\Contracts\\TextToSpeechConversionOperationModelInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/Models/TextToSpeechConversion/Contracts/TextToSpeechConversionOperationModelInterface.php'
 	),
 	'WordPress\\AiClient\\Providers\\OpenAiCompatibleImplementation\\AbstractOpenAiCompatibleImageGenerationModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/OpenAiCompatibleImplementation/AbstractOpenAiCompatibleImageGenerationModel.php'
 	),
 	'WordPress\\AiClient\\Providers\\OpenAiCompatibleImplementation\\AbstractOpenAiCompatibleModelMetadataDirectory' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/OpenAiCompatibleImplementation/AbstractOpenAiCompatibleModelMetadataDirectory.php'
 	),
 	'WordPress\\AiClient\\Providers\\OpenAiCompatibleImplementation\\AbstractOpenAiCompatibleTextGenerationModel' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/OpenAiCompatibleImplementation/AbstractOpenAiCompatibleTextGenerationModel.php'
 	),
 	'WordPress\\AiClient\\Providers\\ProviderRegistry' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Providers/ProviderRegistry.php'
 	),
 	'WordPress\\AiClient\\Results\\Contracts\\ResultInterface' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Results/Contracts/ResultInterface.php'
 	),
 	'WordPress\\AiClient\\Results\\DTO\\Candidate' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Results/DTO/Candidate.php'
 	),
 	'WordPress\\AiClient\\Results\\DTO\\GenerativeAiResult' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Results/DTO/GenerativeAiResult.php'
 	),
 	'WordPress\\AiClient\\Results\\DTO\\TokenUsage' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Results/DTO/TokenUsage.php'
 	),
 	'WordPress\\AiClient\\Results\\Enums\\FinishReasonEnum' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Results/Enums/FinishReasonEnum.php'
 	),
 	'WordPress\\AiClient\\Tools\\DTO\\FunctionCall' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Tools/DTO/FunctionCall.php'
 	),
 	'WordPress\\AiClient\\Tools\\DTO\\FunctionDeclaration' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Tools/DTO/FunctionDeclaration.php'
 	),
 	'WordPress\\AiClient\\Tools\\DTO\\FunctionResponse' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Tools/DTO/FunctionResponse.php'
 	),
 	'WordPress\\AiClient\\Tools\\DTO\\WebSearch' => array(
-		'version' => '0.3.0.0',
+		'version' => '0.3.1.0',
 		'path'    => $vendorDir . '/wordpress/php-ai-client/src/Tools/DTO/WebSearch.php'
 	),
 );

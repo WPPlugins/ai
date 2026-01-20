@@ -4,11 +4,10 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitc55bab2aba22f24cd49e2e08a8ae0050
+class ComposerStaticInit8c7b4ffe92f2ad6287883af4d77ae819
 {
     public static $files = array (
         'b952b7bb71a5e8271abe3f2cc08a14a8' => __DIR__ . '/..' . '/wordpress/php-ai-client/src/polyfills.php',
-        '2d223b650b5c56928c1affa16ee5cfe2' => __DIR__ . '/..' . '/wordpress/abilities-api/includes/bootstrap.php',
         '901a0fcb8c5137115199739c3d628fd4' => __DIR__ . '/../..' . '/includes/helpers.php',
     );
 
@@ -220,6 +219,10 @@ class ComposerStaticInitc55bab2aba22f24cd49e2e08a8ae0050
         'WP\\MCP\\Transport\\Infrastructure\\McpTransportHelperTrait' => __DIR__ . '/..' . '/wordpress/mcp-adapter/includes/Transport/Infrastructure/McpTransportHelperTrait.php',
         'WP\\MCP\\Transport\\Infrastructure\\RequestRouter' => __DIR__ . '/..' . '/wordpress/mcp-adapter/includes/Transport/Infrastructure/RequestRouter.php',
         'WP\\MCP\\Transport\\Infrastructure\\SessionManager' => __DIR__ . '/..' . '/wordpress/mcp-adapter/includes/Transport/Infrastructure/SessionManager.php',
+        'WordPress\\AI\\Abilities\\Excerpt_Generation\\Excerpt_Generation' => __DIR__ . '/../..' . '/includes/Abilities/Excerpt_Generation/Excerpt_Generation.php',
+        'WordPress\\AI\\Abilities\\Image\\Generate_Image' => __DIR__ . '/../..' . '/includes/Abilities/Image/Generate_Image.php',
+        'WordPress\\AI\\Abilities\\Image\\Import_Base64_Image' => __DIR__ . '/../..' . '/includes/Abilities/Image/Import_Base64_Image.php',
+        'WordPress\\AI\\Abilities\\Summarization\\Summarization' => __DIR__ . '/../..' . '/includes/Abilities/Summarization/Summarization.php',
         'WordPress\\AI\\Abilities\\Title_Generation\\Title_Generation' => __DIR__ . '/../..' . '/includes/Abilities/Title_Generation/Title_Generation.php',
         'WordPress\\AI\\Abilities\\Utilities\\Posts' => __DIR__ . '/../..' . '/includes/Abilities/Utilities/Posts.php',
         'WordPress\\AI\\Abstracts\\Abstract_Ability' => __DIR__ . '/../..' . '/includes/Abstracts/Abstract_Ability.php',
@@ -230,7 +233,14 @@ class ComposerStaticInitc55bab2aba22f24cd49e2e08a8ae0050
         'WordPress\\AI\\Exception\\Invalid_Experiment_Metadata_Exception' => __DIR__ . '/../..' . '/includes/Exception/Invalid_Experiment_Metadata_Exception.php',
         'WordPress\\AI\\Experiment_Loader' => __DIR__ . '/../..' . '/includes/Experiment_Loader.php',
         'WordPress\\AI\\Experiment_Registry' => __DIR__ . '/../..' . '/includes/Experiment_Registry.php',
+        'WordPress\\AI\\Experiments\\Abilities_Explorer\\Abilities_Explorer' => __DIR__ . '/../..' . '/includes/Experiments/Abilities_Explorer/Abilities_Explorer.php',
+        'WordPress\\AI\\Experiments\\Abilities_Explorer\\Ability_Handler' => __DIR__ . '/../..' . '/includes/Experiments/Abilities_Explorer/Ability_Handler.php',
+        'WordPress\\AI\\Experiments\\Abilities_Explorer\\Ability_Table' => __DIR__ . '/../..' . '/includes/Experiments/Abilities_Explorer/Ability_Table.php',
+        'WordPress\\AI\\Experiments\\Abilities_Explorer\\Admin_Page' => __DIR__ . '/../..' . '/includes/Experiments/Abilities_Explorer/Admin_Page.php',
         'WordPress\\AI\\Experiments\\Example_Experiment\\Example_Experiment' => __DIR__ . '/../..' . '/includes/Experiments/Example_Experiment/Example_Experiment.php',
+        'WordPress\\AI\\Experiments\\Excerpt_Generation\\Excerpt_Generation' => __DIR__ . '/../..' . '/includes/Experiments/Excerpt_Generation/Excerpt_Generation.php',
+        'WordPress\\AI\\Experiments\\Image_Generation\\Image_Generation' => __DIR__ . '/../..' . '/includes/Experiments/Image_Generation/Image_Generation.php',
+        'WordPress\\AI\\Experiments\\Summarization\\Summarization' => __DIR__ . '/../..' . '/includes/Experiments/Summarization/Summarization.php',
         'WordPress\\AI\\Experiments\\Title_Generation\\Title_Generation' => __DIR__ . '/../..' . '/includes/Experiments/Title_Generation/Title_Generation.php',
         'WordPress\\AI\\Settings\\Settings_Page' => __DIR__ . '/../..' . '/includes/Settings/Settings_Page.php',
         'WordPress\\AI\\Settings\\Settings_Registration' => __DIR__ . '/../..' . '/includes/Settings/Settings_Registration.php',
@@ -355,9 +365,9 @@ class ComposerStaticInitc55bab2aba22f24cd49e2e08a8ae0050
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc55bab2aba22f24cd49e2e08a8ae0050::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc55bab2aba22f24cd49e2e08a8ae0050::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitc55bab2aba22f24cd49e2e08a8ae0050::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit8c7b4ffe92f2ad6287883af4d77ae819::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit8c7b4ffe92f2ad6287883af4d77ae819::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit8c7b4ffe92f2ad6287883af4d77ae819::$classMap;
 
         }, null, ClassLoader::class);
     }
