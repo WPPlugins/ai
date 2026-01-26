@@ -242,6 +242,7 @@ class ComposerStaticInit8c7b4ffe92f2ad6287883af4d77ae819
         'WordPress\\AI\\Experiments\\Image_Generation\\Image_Generation' => __DIR__ . '/../..' . '/includes/Experiments/Image_Generation/Image_Generation.php',
         'WordPress\\AI\\Experiments\\Summarization\\Summarization' => __DIR__ . '/../..' . '/includes/Experiments/Summarization/Summarization.php',
         'WordPress\\AI\\Experiments\\Title_Generation\\Title_Generation' => __DIR__ . '/../..' . '/includes/Experiments/Title_Generation/Title_Generation.php',
+        'WordPress\\AI\\Services\\AI_Service' => __DIR__ . '/../..' . '/includes/Services/AI_Service.php',
         'WordPress\\AI\\Settings\\Settings_Page' => __DIR__ . '/../..' . '/includes/Settings/Settings_Page.php',
         'WordPress\\AI\\Settings\\Settings_Registration' => __DIR__ . '/../..' . '/includes/Settings/Settings_Registration.php',
         'WordPress\\AI_Client\\AI_Client' => __DIR__ . '/..' . '/wordpress/wp-ai-client/includes/AI_Client.php',

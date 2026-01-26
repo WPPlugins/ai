@@ -154,6 +154,7 @@ return array(
     'WordPress\\AI\\Experiments\\Image_Generation\\Image_Generation' => $baseDir . '/includes/Experiments/Image_Generation/Image_Generation.php',
     'WordPress\\AI\\Experiments\\Summarization\\Summarization' => $baseDir . '/includes/Experiments/Summarization/Summarization.php',
     'WordPress\\AI\\Experiments\\Title_Generation\\Title_Generation' => $baseDir . '/includes/Experiments/Title_Generation/Title_Generation.php',
+    'WordPress\\AI\\Services\\AI_Service' => $baseDir . '/includes/Services/AI_Service.php',
     'WordPress\\AI\\Settings\\Settings_Page' => $baseDir . '/includes/Settings/Settings_Page.php',
     'WordPress\\AI\\Settings\\Settings_Registration' => $baseDir . '/includes/Settings/Settings_Registration.php',
     'WordPress\\AI_Client\\AI_Client' => $vendorDir . '/wordpress/wp-ai-client/includes/AI_Client.php',
