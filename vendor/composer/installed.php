@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wordpress/ai',
-        'pretty_version' => '0.2.1',
-        'version' => '0.2.1.0',
-        'reference' => '9afabb2ea4c0d5f96183994c2af4cdb06dac71b1',
+        'pretty_version' => '0.3.0',
+        'version' => '0.3.0.0',
+        'reference' => 'a167a5715a7dd8c2f5fab6cd67126243ab213600',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -130,9 +130,9 @@
             ),
         ),
         'wordpress/ai' => array(
-            'pretty_version' => '0.2.1',
-            'version' => '0.2.1.0',
-            'reference' => '9afabb2ea4c0d5f96183994c2af4cdb06dac71b1',
+            'pretty_version' => '0.3.0',
+            'version' => '0.3.0.0',
+            'reference' => 'a167a5715a7dd8c2f5fab6cd67126243ab213600',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
