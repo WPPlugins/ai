@@ -1,17 +1,17 @@
 <?php
 /**
- * AI Review Notes WordPress Ability implementation.
+ * Editorial Notes WordPress Ability implementation.
  *
  * @package WordPress\AI
  */
 
 declare( strict_types=1 );
 
-namespace WordPress\AI\Abilities\Review_Notes;
+namespace WordPress\AI\Abilities\Editorial_Notes;
 
 use WP_Error;
 use WordPress\AI\Abstracts\Abstract_Ability;
-use WordPress\AI\Experiments\Review_Notes\Review_Notes as Review_Notes_Experiment;
+use WordPress\AI\Experiments\Editorial_Notes\Editorial_Notes as Editorial_Notes_Experiment;
 
 use function WordPress\AI\normalize_content;
 
@@ -21,14 +21,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * AI Review Notes WordPress Ability.
+ * Editorial Notes WordPress Ability.
  *
  * Reviews a single block's content and returns suggestions for the specified
  * review types (Accessibility, Readability, Grammar, SEO, etc.).
  *
  * @since 0.4.0
  */
-class Review_Notes extends Abstract_Ability {
+class Editorial_Notes extends Abstract_Ability {
 
 	/**
 	 * Review types supported by this Ability.
@@ -361,11 +361,11 @@ class Review_Notes extends Abstract_Ability {
 	}
 
 	/**
-	 * Gets a prompt builder for generating review notes.
+	 * Gets a prompt builder for generating editorial notes.
 	 *
 	 * @since 0.7.0
 	 *
-	 * @param string $prompt The prompt to generate review notes from.
+	 * @param string $prompt The prompt to generate editorial notes from.
 	 * @param string $block_type The block type identifier.
 	 * @return \WP_AI_Client_Prompt_Builder|\WP_Error The prompt builder, or a WP_Error on failure.
 	 */
@@ -374,11 +374,11 @@ class Review_Notes extends Abstract_Ability {
 			->using_system_instruction( $this->get_system_instruction( null, array( 'block_name' => $block_type ) ) )
 			->as_json_response( $this->suggestions_schema() );
 
-		$prompt_builder = $this->set_provider_model_preference( $prompt_builder, Review_Notes_Experiment::class );
+		$prompt_builder = $this->set_provider_model_preference( $prompt_builder, Editorial_Notes_Experiment::class );
 
 		return $this->ensure_text_generation_supported(
 			$prompt_builder,
-			esc_html__( 'Review notes generation failed. Please ensure you have a connected provider that supports text generation.', 'ai' )
+			esc_html__( 'Editorial notes generation failed. Please ensure you have a connected provider that supports text generation.', 'ai' )
 		);
 	}
 

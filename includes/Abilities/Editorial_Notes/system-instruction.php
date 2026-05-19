@@ -1,8 +1,8 @@
 <?php
 /**
- * System instruction for the Review Notes ability.
+ * System instruction for the Editorial Notes ability.
  *
- * @package WordPress\AI\Abilities\Review_Notes
+ * @package WordPress\AI\Abilities\Editorial_Notes
  */
 
 // Exit if accessed directly.

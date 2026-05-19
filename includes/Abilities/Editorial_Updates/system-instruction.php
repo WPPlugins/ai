@@ -1,8 +1,8 @@
 <?php
 /**
- * System instruction for the Refine Notes ability.
+ * System instruction for the Editorial Updates ability.
  *
- * @package WordPress\AI\Abilities\Refine_Notes
+ * @package WordPress\AI\Abilities\Editorial_Updates
  */
 
 // Exit if accessed directly.

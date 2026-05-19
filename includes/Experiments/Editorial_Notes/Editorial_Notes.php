@@ -1,15 +1,15 @@
 <?php
 /**
- * AI Review Notes experiment implementation.
+ * Editorial Notes experiment implementation.
  *
  * @package WordPress\AI
  */
 
 declare( strict_types=1 );
 
-namespace WordPress\AI\Experiments\Review_Notes;
+namespace WordPress\AI\Experiments\Editorial_Notes;
 
-use WordPress\AI\Abilities\Review_Notes\Review_Notes as Review_Notes_Ability;
+use WordPress\AI\Abilities\Editorial_Notes\Editorial_Notes as Editorial_Notes_Ability;
 use WordPress\AI\Abstracts\Abstract_Feature;
 use WordPress\AI\Asset_Loader;
 use WordPress\AI\Experiments\Experiment_Category;
@@ -20,20 +20,20 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * AI Review Notes experiment.
+ * Editorial Notes experiment.
  *
- * Runs a block-by-block AI review pass on post content, creating WordPress Notes
+ * Runs a block-by-block review pass on post content, creating WordPress Notes
  * with actionable suggestions for Accessibility, Readability, Grammar, and SEO.
  *
  * @since 0.4.0
  */
-class Review_Notes extends Abstract_Feature {
+class Editorial_Notes extends Abstract_Feature {
 
 	/**
 	 * {@inheritDoc}
 	 */
 	public static function get_id(): string {
-		return 'review-notes';
+		return 'editorial-notes';
 	}
 
 	/**
@@ -41,8 +41,8 @@ class Review_Notes extends Abstract_Feature {
 	 */
 	protected function load_metadata(): array {
 		return array(
-			'label'       => __( 'Review Notes', 'ai' ),
-			'description' => __( 'Reviews post content block-by-block and adds Notes with suggestions for Accessibility, Readability, Grammar, and SEO. Requires an AI connector that includes support for text generation models.', 'ai' ),
+			'label'       => __( 'Editorial Notes', 'ai' ),
+			'description' => __( 'Adds editorial suggestions to posts block-by-block, covering Accessibility, Readability, Grammar, and SEO. Requires an AI connector that includes support for text generation models.', 'ai' ),
 			'category'    => Experiment_Category::EDITOR,
 		);
 	}
@@ -80,7 +80,7 @@ class Review_Notes extends Abstract_Feature {
 			array(
 				'label'         => $this->get_label(),
 				'description'   => $this->get_description(),
-				'ability_class' => Review_Notes_Ability::class,
+				'ability_class' => Editorial_Notes_Ability::class,
 			),
 		);
 	}
@@ -123,10 +123,10 @@ class Review_Notes extends Abstract_Feature {
 	 * @since 0.4.0
 	 */
 	public function enqueue_assets(): void {
-		Asset_Loader::enqueue_script( 'review_notes', 'experiments/review-notes' );
+		Asset_Loader::enqueue_script( 'editorial_notes', 'experiments/editorial-notes', array( 'include_core_abilities' => true ) );
 		Asset_Loader::localize_script(
-			'review_notes',
-			'ReviewNotesData',
+			'editorial_notes',
+			'EditorialNotesData',
 			array(
 				'enabled' => $this->is_enabled(),
 			)
